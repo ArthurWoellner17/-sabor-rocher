@@ -1,0 +1,96 @@
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+
+    body {
+        background-color: #000000;
+        text-align: center;
+        color: #ffffff;
+        font-family: 'Arial', 'Helvetica', sans-serif;
+        line-height: 1.6;
+    }
+
+
+    /* Título Principal */
+    .title {
+        color: #FF6600;           /* Laranja vibrante */
+        text-align: center;
+        font-size: 3.5rem;
+        font-weight: bold;
+        margin: 30px 0;
+        text-shadow: 0 0 15px rgba(255, 102, 0, 0.5);
+        letter-spacing: 2px;
+    }
+
+
+    h1 {
+        color: #FF6600;
+        text-align: center;
+        font-size: 50px;
+    }
+
+
+    h2 {
+        color: #FF6600;
+    }
+
+    header p {
+        color: #000;
+    }
+    /* Cabeçalho */
+    header {
+        background-color: #ffffff;
+        padding: 20px 0;
+        border-bottom: 3px solid #FF6600;
+
+    }
+
+
+    /* Container principal */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+
+    /* Textos gerais */
+    p, span, li, a {
+        color: #ffffff;
+    }
+
+
+    a {
+        color: #FF9900;
+        text-decoration: none;
+    }
+
+
+    a:hover {
+        color: #FF6600;
+        text-decoration: underline;
+    }
+
+
+    /* Cardápio / Seções */
+    .section-title {
+        color: #FF6600;
+        text-align: center;
+        margin: 40px 0 25px;
+        font-size: 2.2rem;
+        border-bottom: 2px solid #FF6600;
+        padding-bottom: 10px;
+        display: inline-block;
+    }
+
+    footer {
+        text-align: center;
+    }
+   
+    .img {
+        margin: 15px;
+    }
